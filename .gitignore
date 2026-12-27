@@ -1,0 +1,15 @@
+# Backend
+slotsync-backend/target/
+*.class
+*.log
+
+# Frontend
+slotsync-frontend/node_modules/
+slotsync-frontend/dist/
+slotsync-frontend/.env.local
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.iml
